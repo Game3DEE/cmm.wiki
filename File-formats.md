@@ -1,6 +1,4 @@
-# Supported File formats
-
-## Official Carnivores games
+# Official Carnivores games
 
 
 | Ext | Description |
@@ -20,7 +18,7 @@ Found in:
 * [Carnivores Dinosaur Hunter (mobile)](https://carnivores.fandom.com/wiki/Carnivores:_Dinosaur_Hunter_(Mobile))
 * [Carnivores Ice Age (mobile)](https://carnivores.fandom.com/wiki/Carnivores:_Ice_Age_(Mobile))
 
-## SunStorm, Inc games
+# SunStorm, Inc games
 
 | Ext | Description |
 | --- | --- |
@@ -33,7 +31,7 @@ Found in:
 * [Deer Hunter 3 Gold](https://en.wikipedia.org/wiki/Deer_Hunter_(series))
 * [Rocky Mountain Trophy Hunter 3](https://www.mobygames.com/game/windows/rocky-mountain-trophy-hunter-3-trophies-of-the-west)
 
-## Serious Sam Engine
+# Serious Sam Engine
 
 | Ext | Description |
 | --- | --- |
