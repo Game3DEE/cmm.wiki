@@ -1,6 +1,5 @@
 # Official Carnivores games
 
-
 | Ext | Description |
 | --- | --- |
 | 3DF | Static, optionally rigged 3D model format |
@@ -43,3 +42,36 @@ Found in:
 * [Carnivores Cityscape](https://carnivores.fandom.com/wiki/Carnivores_Cityscape)
 * [Serious Sam: The First Encounter](https://serioussam.fandom.com/wiki/Serious_Sam:_The_First_Encounter)
 * [Serious Sam: The Second Encounter](https://serioussam.fandom.com/wiki/Serious_Sam:_The_Second_Encounter)
+* [Last Chaos (MMORPG)](https://lastchaos.gamigo.com)
+
+# Vivisector
+
+| Ext | Description |
+| --- | --- |
+| CMF | Rigged 3D model format |
+| TRK | Single bone-based animation (WIP) |
+
+Found in:
+
+* [Vivisector: The Beast Within](https://carnivores.fandom.com/wiki/Vivisector:_Beast_Within)
+
+# Chasm: The Rift
+
+| Ext | Description |
+| --- | --- |
+| 3O | 3D model format |
+
+Found in:
+
+* [Chasm: The Rift](https://carnivores.fandom.com/wiki/Chasm:_The_Rift)
+
+# Prism3D engine
+
+| Ext | Description |
+| --- | --- |
+| PMD | Animated 3D model format |
+
+Found in:
+
+* [Shark! Hunting the Great White](https://carnivores.fandom.com/wiki/Shark!_Hunting_the_Great_White)
+* also in Hunting Unlimited 1/2/3/4/2008/2009/2010 but unfortunately the current code does not support these newer versions.
