@@ -70,6 +70,7 @@ Found in:
 | Ext | Description |
 | --- | --- |
 | PMD | Animated 3D model format |
+| GDT | Level geometry format |
 
 Found in:
 
