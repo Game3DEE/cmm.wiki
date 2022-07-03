@@ -44,7 +44,7 @@ Found in:
 * [Serious Sam: The Second Encounter](https://serioussam.fandom.com/wiki/Serious_Sam:_The_Second_Encounter)
 * [Last Chaos (MMORPG)](https://lastchaos.gamigo.com)
 
-# Vivisector
+# Vivisector/Cryostasis
 
 | Ext | Description |
 | --- | --- |
@@ -54,6 +54,7 @@ Found in:
 Found in:
 
 * [Vivisector: The Beast Within](https://carnivores.fandom.com/wiki/Vivisector:_Beast_Within)
+* [Cryostasis: Sleep of Reason](https://carnivores.fandom.com/wiki/Cryostasis:_Sleep_of_Reason)
 
 # Chasm: The Rift
 
