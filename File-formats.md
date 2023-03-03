@@ -25,10 +25,15 @@ Found in:
 
 Found in:
 
-* [Primal Prey](https://carnivores.fandom.com/wiki/Primal_Prey)
-* [Deer Hunter 3: The Legend Continues](https://en.wikipedia.org/wiki/Deer_Hunter_(series))
-* [Deer Hunter 3 Gold](https://en.wikipedia.org/wiki/Deer_Hunter_(series))
-* [Rocky Mountain Trophy Hunter 3](https://www.mobygames.com/game/windows/rocky-mountain-trophy-hunter-3-trophies-of-the-west)
+* [Rocky Mountain Trophy Hunter II: Above the Treeline (1999)](https://en.wikipedia.org/wiki/Rocky_Mountain_Trophy_Hunter)
+* [Deer Hunter 3: The Legend Continues (1999)](https://en.wikipedia.org/wiki/Deer_Hunter_(series))
+* [Deer Hunter 3 Gold (2000)](https://en.wikipedia.org/wiki/Deer_Hunter_(series))
+* [Deer Hunter 4 (2000)](https://en.wikipedia.org/wiki/Deer_Hunter_(series))
+* [Rocky Mountain Trophy Hunter 3 (2000)](https://www.mobygames.com/game/windows/rocky-mountain-trophy-hunter-3-trophies-of-the-west)
+* [High Impact Paintball (2000)](https://www.mobygames.com/game/3045/high-impact-paintball/)
+* [Primal Prey (2001)](https://carnivores.fandom.com/wiki/Primal_Prey)
+* [B-17 Gunner: Air War Over Germany (2001)](https://en.wikipedia.org/wiki/B-17_Gunner:_Air_War_Over_Germany)
+* [RC Daredevil (2001)](https://www.mobygames.com/game/30237/rc-daredevil/)
 
 # Serious Sam Engine
 
