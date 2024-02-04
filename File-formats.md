@@ -66,6 +66,8 @@ Found in:
 | Ext | Description |
 | --- | --- |
 | 3O | 3D model format |
+| CAR | 3D animated model format |
+| ANI | single animation for a 3O model |
 
 Found in:
 
