@@ -22,6 +22,7 @@ Found in:
 | Ext | Description |
 | --- | --- |
 | SSM | Animated 3D model format |
+| STX | Texture format; currently only 888 (24-bit RGB) format supported |
 
 Found in:
 
@@ -29,6 +30,7 @@ Found in:
 * [Deer Hunter 3: The Legend Continues (1999)](https://en.wikipedia.org/wiki/Deer_Hunter_(series))
 * [Deer Hunter 3 Gold (2000)](https://en.wikipedia.org/wiki/Deer_Hunter_(series))
 * [Deer Hunter 4 (2000)](https://en.wikipedia.org/wiki/Deer_Hunter_(series))
+* [Bird Hunter: Wild Wings (2000)](https://www.mobygames.com/game/3033/bird-hunter-wild-wings-edition/)
 * [Rocky Mountain Trophy Hunter 3 (2000)](https://www.mobygames.com/game/windows/rocky-mountain-trophy-hunter-3-trophies-of-the-west)
 * [High Impact Paintball (2000)](https://www.mobygames.com/game/3045/high-impact-paintball/)
 * [Primal Prey (2001)](https://carnivores.fandom.com/wiki/Primal_Prey)
