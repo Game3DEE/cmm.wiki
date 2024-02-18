@@ -22,7 +22,7 @@ Found in:
 | Ext | Description |
 | --- | --- |
 | SSM | Animated 3D model format |
-| STX | Texture format; currently only 888 (24-bit RGB) format supported |
+| STX | Texture format; only 888/8888 format supported |
 
 Found in:
 
